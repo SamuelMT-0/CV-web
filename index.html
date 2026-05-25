@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ES">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Curriculum Interactivo</title>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <script>
+        function cambiarColor(){
+            // Si el fondo actual es blanco (o está vacío), cambiamos a modo oscuro
+            if (document.body.style.backgroundColor === 'white' || document.body.style.backgroundColor === '') {
+                
+                document.body.style.backgroundColor = '#222222'; // Fondo oscuro
+                document.body.style.color = 'white';             // Texto blanco
+                document.getElementById('boton-estilo').textContent = 'Cambiar a Modo Claro';      // Cambiamos el texto del botón
+                
+            } else {
+                
+                // Si no, volvemos al modo claro
+                document.body.style.backgroundColor = 'white';
+                document.body.style.color = 'black';
+                document.getElementById('boton-estilo').textContent = 'Cambiar a Modo Oscuro';
+                
+            }
+        }
+    </script>        
+    </head>
+    <body>
+        <div id="container" class="container">
+            <div class="header">
+                <div class="img-area">
+                    <img src="imagenes/foto.jpg" alt="Foto de perfil">
+                </div>
+                <h1>Samuel Moreno Trenado</h1>
+                <h3>Curriculum Interactivo - ASIR</h3>                
+                <br/>
+                <div class="contenedor">        
+                <p>Clicka para cambiar a modo claro o modo oscuro</p>
+                <br/>
+                <button id="boton-estilo" onclick="cambiarColor()">Púlsame</button>
+                <br/>            
+            </div>
+        </div>
+        <div class="main">
+            <div class="left">
+                <h2>Información Personal</h2>
+                <p>><strong>Name:</strong> Samuel Moreno Trenado </p>
+                <p>><strong>Edad:</strong> 19 </p>
+                <p>><strong>E-mail:</strong> samuel.moreno.trenado@gmail.com </p>
+                <p>><strong>Teléfono:</strong> 644 10 55 07</p>
+                <h2>Habilidades</h2>
+                    <ul>
+                        <li>HTML/CSS</li>
+                        <li>Edición de vídeo</li>
+                        <li>MySQL</li>
+                        <li>Docker</li>
+                    </ul>
+                <h2>Educación</h2>
+                <h3>Educación Secundaria Obligatoria</h3>
+                <p>IES Santa Catalina de Siena</p>    
+                <h3>Ciclo Formativo Medio SMR</h3>
+                <p>IES Fidiana</p>
+                <h3>Ciclo Formativo Superior ASIR</h3>
+                <p>IES Gran Capitán</p>
+            </div>
+            <div class="right">
+                <h2>Experiencia Laboral</h2>
+                <h3>Soluciones Digitales De La Rubia</h3>
+                <p><strong>Puesto:</strong> Técnico de impresoras</p>
+                <p><strong>Duración:</strong> 3 meses</p>
+                    <ul>
+                        <li>Mantenimiento de impresoras</li>
+                        <li>Atención al cliente</li>
+                    </ul>                              
+            </div>
+        </div>
+    </body>
+</html>
